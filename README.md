@@ -1,4 +1,4 @@
-# christineee.com, christinespades.com
+# christinespades.com
 ## Overview
 Repository for my personal website built with plain HTML, CSS, and JavaScript. The project is intentionally lightweight, dependency-free, and easy to host, with a focus on clarity, performance, and long-term flexibility rather than frameworks or build tooling.
 
