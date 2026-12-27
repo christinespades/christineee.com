@@ -24,7 +24,7 @@ body {
   background-image: url("/images/okokok.gif");
   background-repeat: repeat;
   background-position: top left;
-  background-size: 100px 100px;
+  background-size: 800px 800px;
 }
 
 body::after {
